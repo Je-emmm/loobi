@@ -89,7 +89,7 @@ const LEFT_PAGE6=`
   <div class="item ticket" style="left:185px;top:56px;text-align:center;transform:rotate(-3deg)">ALMOST<br>THE END ♡</div>
   <svg class="item ecg" style="left:0;top:172px" width="520" height="120" viewBox="0 0 520 120" aria-hidden="true"><path pathLength="100" d="M0 60H70l14-20 18 55 22-80 18 60 12-15H360l14-20 18 55 22-80 18 60 12-15H520"/></svg>
   ${beat(182,160,156,-6)}${beat(96,126,48,14)}${beat(386,304,54,-12)}
-  <p class="item scrib" style="left:0;width:520px;text-align:center;top:326px;font-size:30px">dug dug… dug dug ♡</p>
+  <p class="item scrib" style="left:0;width:520px;text-align:center;top:326px;font-size:30px">jas min di on mag lu yan cle mi no</p>
   ${sticker('couple.png',168,388,188,2)}
   ${sticker('rose.png',412,388,80,10)}
   ${sticker('bouquets.png',16,492,154,-10)}
